@@ -22,6 +22,8 @@ Open-source projects are great for getting started and serve as a good source fo
 
 [**Merp**](https://github.com/mastreeno/Merp) (**Merp**) (**AGPL-3.0**) - An event-based Micro ERP developed by Andrea Saltarello using ASP.NET Core 3.1
 
+[**ImageMinify**](https://github.com/Moresl/ImageMinify) (**Image Compression Tool**) (**MIT**) - is a lightweight batch image compression tool supporting JPEG/PNG/WebP formats, built with WPF and ImageSharp on .NET Core.
+
 ## Sample & Reference Applications
 
 [**eShopOnContainers**](https://github.com/dotnet-architecture/eShopOnContainers) (**Container-based microservices architecture**) (**MIT**) - is a sample reference application demonstrating various architecture patterns of container-based microservices by Microsoft.

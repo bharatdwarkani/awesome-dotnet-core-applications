@@ -70,6 +70,8 @@ Open-source projects are great for getting started and serve as a good source fo
 
 [**Pacco**](https://github.com/devmentors/Pacco) (**Sample**) (**MIT**) - microservices solution in .NET Core 3.1 based on the cloud-agnostic approach.
 
+**[Agentic Architect](https://github.com/agenticstandardcontact-byte/agentic-architect)** (**Cursor / AI tooling**) (**MIT**) - Directory-scoped .mdc rules and Learning Log protocol for C#/.NET teams using Cursor.
+
 [**Awesome collection of .NET Core Static Analyzers**](https://github.com/bharatdwarkani/awesome-dotnet-core-static-analyzers/blob/master/README.md) - static Analyzers using the .NET Compiler Platform (Roslyn) to enforce and improve code quality
 
 [**Awesome collection of Libraries to build SaaS applications**](https://github.com/bharatdwarkani/awesome-libraries-to-build-sass-application-dotnet-core) -  Awesome collection of libraries to build Software as a Service (SaaS) application using ASP.NET Core  

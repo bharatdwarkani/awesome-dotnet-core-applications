@@ -22,6 +22,8 @@ Open-source projects are great for getting started and serve as a good source fo
 
 [**Merp**](https://github.com/mastreeno/Merp) (**Merp**) (**AGPL-3.0**) - An event-based Micro ERP developed by Andrea Saltarello using ASP.NET Core 3.1
 
+[**Longevity World Cup**](https://github.com/nopara73/LongevityWorldCup) (**Healthspan competition**) (**MIT**) - Open-source ASP.NET Core platform for biological-age calculators, athlete profiles, and public longevity leaderboards.
+
 ## Sample & Reference Applications
 
 [**eShopOnContainers**](https://github.com/dotnet-architecture/eShopOnContainers) (**Container-based microservices architecture**) (**MIT**) - is a sample reference application demonstrating various architecture patterns of container-based microservices by Microsoft.
